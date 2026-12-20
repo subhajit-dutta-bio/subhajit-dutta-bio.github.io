@@ -83,7 +83,7 @@
     $$("[data-copy-email]").forEach(b => b.addEventListener("click", () => copyText(P.email, $("[data-email]"))));
     // Legal
     const POS = P.position || {};
-    const posVal = { role: POS.role, city: POS.city, orgFull: POS.orgFull, place: [POS.city, POS.country].filter(Boolean).join(", ") };
+    const posVal = { role: POS.role, now: [POS.headline || POS.role, POS.org].filter(Boolean).join(", "), city: POS.city, orgFull: POS.orgFull, place: [POS.city, POS.country].filter(Boolean).join(", ") };
     $$("[data-pos]").forEach(n => { const v = posVal[n.dataset.pos]; if (v) n.textContent = v; });
     $$("[data-legal-address]").forEach(n => { n.textContent = P.legal && P.legal.address ? P.legal.address : ""; if (unset(P.legal && P.legal.address)) n.classList.add("todo"); });
     $$("[data-legal-phone]").forEach(n => { const ph = P.legal && P.legal.phone; if (ph) n.textContent = ph; else n.closest("p") && (n.closest("p").hidden = true); });
