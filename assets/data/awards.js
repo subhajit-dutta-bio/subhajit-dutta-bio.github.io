@@ -14,7 +14,7 @@ window.SITE.awardGroups = [
 ];
 window.SITE.awards = [
   // Prizes and distinctions
-  {group:"prize", sort:"2026-12", when:"2026", title:"PhD with distinction (cum laude)", where:"University of Hamburg / University Medical Center Hamburg-Eppendorf (UKE)", note:"Doctoral thesis defended 3 December 2026."},
+  {group:"prize", sort:"2026-12", when:"2026", title:"Doctoral defence passed with distinction (cum laude)", where:"University of Hamburg / University Medical Center Hamburg-Eppendorf (UKE)", note:"Defended 3 December 2026 (PhD qualified; formal degree award pending)."},
   {group:"prize", sort:"2026-08", when:"2026", title:"Selected speaker, Three Minute Thesis", where:"Hamburg Research Academy", note:"One of 10 speakers selected from 19 applicants."},
   {group:"prize", sort:"2025-06", when:"2025", title:"Best oral presentation", where:"6th EUGLOH Annual Student Research Conference, University of Porto", highlight:true},
   {group:"prize", sort:"2025-03", when:"2025", title:"Second-best poster", where:"SFB/CRC 1348 Dynamic Cellular Interfaces, Universität Münster", highlight:true},

@@ -15,7 +15,7 @@ window.SITE.profile = {
   // announce the move, set org to e.g. "IFOM, Milan" and city/country to Milan/Italy, then run the build.
   position: {
     role: "Researcher",
-    headline: "Researcher in cancer biology and computation (PhD, cum laude)",
+    headline: "Researcher in cancer biology and computation (PhD qualified, award pending)",
     org: "",
     orgFull: "",
     city: "Hamburg",

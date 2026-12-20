@@ -13,9 +13,9 @@ window.SITE.journey = [
  },
  {
   "when": "2023 – 2026",
-  "title": "PhD, Cell and Molecular Biology (<i>cum laude</i>)",
+  "title": "Doctoral studies in Cell and Molecular Biology (PhD qualified, award pending)",
   "where": "University of Hamburg / University Medical Center Hamburg-Eppendorf (UKE)",
-  "what": "Defended 3 December 2026 (<i>cum laude</i>). Thesis: <i>Mitochondria Associated Translational Hotspots in Cell Migration of Metastatic Breast Cancer</i> (eDiss urn:nbn:en:gbv:18-ediss-143338)."
+  "what": "Doctoral defence passed 3 December 2026 (<i>cum laude</i>); library deposit completed, formal degree award pending. Thesis: <i>Mitochondria Associated Translational Hotspots in Cell Migration of Metastatic Breast Cancer</i> (eDiss urn:nbn:en:gbv:18-ediss-143338)."
  },
  {
   "when": "2020 – 2023",
