@@ -8,8 +8,14 @@ window.SITE.journey = [
  {
   "when": "2023 – present",
   "title": "Researcher",
-  "where": "University Medical Center Hamburg-Eppendorf (UKE), University of Hamburg",
+  "where": "Institute of Biochemistry and Molecular Cell Biology (IBMZ), University Medical Center Hamburg-Eppendorf (UKE), University of Hamburg",
   "what": "Research on cytoskeletal dynamics, organelle coordination and local translation in cancer cell migration. Teaching in UKE degree programmes (2026); supervised master's and PhD students in live-cell imaging, image analysis and cloning."
+ },
+ {
+  "when": "2023 – 2026",
+  "title": "PhD, Cell and Molecular Biology (<i>cum laude</i>)",
+  "where": "University of Hamburg / University Medical Center Hamburg-Eppendorf (UKE)",
+  "what": "Defended 3 December 2026 (<i>cum laude</i>). Thesis: <i>Mitochondria Associated Translational Hotspots in Cell Migration of Metastatic Breast Cancer</i> (eDiss urn:nbn:en:gbv:18-ediss-143338)."
  },
  {
   "when": "2020 – 2023",
@@ -45,7 +51,7 @@ window.SITE.journey = [
   "when": "2013 – 2016",
   "title": "BSc (Hons) Botany",
   "where": "University of Burdwan, West Bengal",
-  "what": ""
+  "what": "Department Gold Medal; first rank."
  }
 ];
 window.SITE.methods = [

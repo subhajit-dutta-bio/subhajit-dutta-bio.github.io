@@ -14,10 +14,12 @@ window.SITE.awardGroups = [
 ];
 window.SITE.awards = [
   // Prizes and distinctions
+  {group:"prize", sort:"2026-12", when:"2026", title:"PhD with distinction (cum laude)", where:"University of Hamburg / University Medical Center Hamburg-Eppendorf (UKE)", note:"Doctoral thesis defended 3 December 2026."},
   {group:"prize", sort:"2026-08", when:"2026", title:"Selected speaker, Three Minute Thesis", where:"Hamburg Research Academy", note:"One of 10 speakers selected from 19 applicants."},
   {group:"prize", sort:"2025-06", when:"2025", title:"Best oral presentation", where:"6th EUGLOH Annual Student Research Conference, University of Porto", highlight:true},
   {group:"prize", sort:"2025-03", when:"2025", title:"Second-best poster", where:"SFB/CRC 1348 Dynamic Cellular Interfaces, Universität Münster", highlight:true},
   {group:"prize", sort:"2022-11", when:"2022", title:"Best oral presentation", where:"49th Annual Conference of the Indian Immunology Society (Immunocon)", highlight:true},
+  {group:"prize", sort:"2016", when:"2016", title:"Department Gold Medal (first rank, BSc Botany)", where:"University of Burdwan"},
 
   // Research and travel grants
   {group:"grant", sort:"2026-11", when:"2026 – 2027", title:"Google Antigravity upgraded access for scientists", where:"Google", note:"Six months of top-tier access to Google Antigravity, including Gemini 4 Argon and Carbon, for non-commercial research."},
@@ -32,9 +34,10 @@ window.SITE.awards = [
   {group:"fellowship", sort:"2018", when:"2016 – 2018", title:"DBT Merit Scholarship", where:"Department of Biotechnology, India", note:"MSc Biotechnology, Banaras Hindu University."},
 
   // Community roles
+  {group:"role", sort:"2026", when:"2026 – present", title:"Aula Team Program Member", where:"The Aula Fellowship"},
   {group:"role", sort:"2026", when:"2025 – 2026", title:"eLife Ambassador", where:"eLife"},
   {group:"role", sort:"2026", when:"Current", title:"EACR Ambassador", where:"European Association for Cancer Research"},
   {group:"role", sort:"2026", when:"Current", title:"FocalPlane Correspondent", where:"The Company of Biologists"},
   {group:"role", sort:"2026", when:"Current", title:"Senior Collaborator", where:"Global Burden of Disease (GBD) network, IHME"},
-  {group:"role", sort:"2026", when:"Current", title:"Member", where:"The Alan Turing Institute"}
+  {group:"role", sort:"2026", when:"Current", title:"Member, Data-Centric Biological Design and Engineering Interest Group", where:"The Alan Turing Institute"}
 ];

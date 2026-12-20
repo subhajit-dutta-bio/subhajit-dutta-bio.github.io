@@ -7,6 +7,11 @@
    ============================================================ */
 window.SITE = window.SITE || {};
 window.SITE.news = [
+  {date:"2026-12-19", text:"Review with Namrata Maity published in <i>The Journal of Precision Medicine: Health and Disease</i>: VDAC1 functional states in cancer, from mitochondrial gatekeeper to precision target.", url:"https://doi.org/10.1016/j.premed.2026.100077"},
+  {date:"2026-12-16", text:"Three December preprints posted alongside a revised pan-cancer telomere retention study: WEFT on spatial gene-expression orientation against tissue fabric (Research Square), sequencing-depth interaction inversion in single-cell data (Preprints.org), and EnhancerForge for grammar-constrained enhancer engineering (bioRxiv).", url:"https://doi.org/10.21203/rs.3.rs-12084936/v1"},
+  {date:"2026-12-03", text:"Defended my PhD thesis, <i>Mitochondria Associated Translational Hotspots in Cell Migration of Metastatic Breast Cancer</i>, with <i>cum laude</i> at University Medical Center Hamburg-Eppendorf (UKE), University of Hamburg."},
+  {date:"2026-12-02", text:"Review with Ananya Banik accepted in <i>Frontiers in Pharmacology</i>: mitochondrial membrane potential and metabolic states in migrastatic drug discovery; presented our ARCADE metastasis biophysics poster at ASCB|EMBO Cell Bio 2026 in San Diego (12–15 December)."},
+  {date:"2026-12-01", text:"Published in <i>The Lancet Infectious Diseases</i>: the GBD 2023 analysis of the global, regional, and national burden of dengue, 1990–2023, to which I contributed as a GBD collaborator.", url:"https://doi.org/10.1016/S1473-3099(26)00528-1"},
   {date:"2026-11-11", text:"Granted six months of upgraded access to Google Antigravity, including the Gemini 4 Argon and Carbon models, through Google's programme supporting non-commercial scientific research with frontier AI."},
   {date:"2026-11-04", text:"Published in <i>The Lancet Gastroenterology &amp; Hepatology</i>: the GBD 2023 analysis of the global burden of gallbladder and biliary diseases in 204 countries and territories, 1990–2023, to which I contributed as a GBD collaborator.", url:"https://doi.org/10.1016/S2468-1253(26)00259-1"},
   {date:"2026-11-03", text:"Sole-author paper accepted in <i>Frontiers in Aging</i>: transcriptional signatures of senescence and telomere biology across immune cell types during human ageing."},
