@@ -8,8 +8,6 @@
 window.SITE = window.SITE || {};
 window.SITE.talks = [
   {kind:"poster", sort:"2026-12", when:"12–15 December 2026", title:"ARCADE: Actin Remodelling Classification And Dynamic Evaluation reveals a single biophysical predictor of metastasis", where:"ASCB|EMBO Cell Bio 2026, San Diego, USA", what:"Poster PP0268, Board B078.", tag:"EMBO Travel Grant"},
-  {kind:"poster", sort:"2026-10", when:"12–16 October 2026", title:"EMBO Workshop: The DNA Damage Response in Cell Physiology and Disease", where:"Sounio, Greece"},
-  {kind:"poster", sort:"2026-09", when:"7–11 September 2026", title:"EMBO Workshop: Physics of Cells", where:"Egmond aan Zee, Netherlands"},
   {kind:"talk", sort:"2026-08", when:"25 August 2026", title:"Hamburg Three Minute Thesis Competition", where:"Hamburg Research Academy", tag:"Selected speaker (10 of 19 applicants)", photo:"/assets/img/talk-3mt-2026.webp"},
   {kind:"poster", sort:"2026-07", when:"2–3 July 2026", title:"6th Annual SYMGLOH Symposium on Global Health Research", where:"Université Paris-Saclay, Paris"},
   {kind:"talk", sort:"2025-12", when:"December 2025", title:"Mitochondria anchor local translation and drive metastatic migration", where:"ASCB|EMBO Cell Bio 2025, Philadelphia", what:"Minisymposium oral presentation, Cancer Cell Biology: Cellular Interactions in the Tumor Microenvironment, and poster (abstract 3231).", tag:"Minisymposium talk, EMBO Travel Grant"},
