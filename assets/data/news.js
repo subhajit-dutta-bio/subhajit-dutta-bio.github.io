@@ -7,6 +7,7 @@
    ============================================================ */
 window.SITE = window.SITE || {};
 window.SITE.news = [
+  {date:"2026-12-21", text:"Original research article with Antonio Virgilio Failla accepted in <i>Frontiers in Cell and Developmental Biology</i>: actin nematic organisation in breast cancer, linking multi-scale structural and dynamic cytoskeletal phenotypes to a tumour-associated actomyosin programme."},
   {date:"2026-12-19", text:"Review with Namrata Maity published in <i>The Journal of Precision Medicine: Health and Disease</i>: VDAC1 functional states in cancer, from mitochondrial gatekeeper to precision target.", url:"https://doi.org/10.1016/j.premed.2026.100077"},
   {date:"2026-12-16", text:"Three December preprints posted alongside a revised pan-cancer telomere retention study: WEFT on spatial gene-expression orientation against tissue fabric (Research Square), sequencing-depth interaction inversion in single-cell data (Preprints.org), and EnhancerForge for grammar-constrained enhancer engineering (bioRxiv).", url:"https://doi.org/10.21203/rs.3.rs-12084936/v1"},
   {date:"2026-12-03", text:"Passed my doctoral defence (<i>cum laude</i>; PhD qualified, award pending) at University Medical Center Hamburg-Eppendorf (UKE), University of Hamburg, for my thesis <i>Mitochondria Associated Translational Hotspots in Cell Migration of Metastatic Breast Cancer</i>."},
