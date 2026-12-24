@@ -11,8 +11,7 @@ window.SITE.profile = {
   orcid: "0000-0003-2390-7492",
 
   // Current position. The home-page "Now" strip, profile card and footers update from here.
-  // "org" is deliberately empty for now (no institute named on the site); when you are ready to
-  // announce the move, set org to e.g. "IFOM, Milan" and city/country to Milan/Italy, then run the build.
+  // "org" is deliberately empty when no institute is named on the site.
   position: {
     role: "Researcher",
     headline: "Researcher in cancer biology and computation (PhD qualified, award pending)",
