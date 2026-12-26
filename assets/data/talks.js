@@ -14,7 +14,7 @@ window.SITE.talks = [
   {kind:"talk", sort:"2025-06", when:"2025", title:"EUGLOH Annual Student Research Conference", where:"University of Porto", tag:"Best oral presentation"},
   {kind:"poster", sort:"2025-06", when:"June 2025", title:"Mitochondrial dynamics control cancer cell migration", where:"EACR Annual Congress 2025, Lisbon", what:"Dutta S, Boix-Campos J, Sáez PJ. Molecular Oncology 19(S1), 272."},
   {kind:"poster", sort:"2025-03", when:"2025", title:"SFB/CRC 1348 Dynamic Cellular Interfaces", where:"Universität Münster", tag:"2nd best poster"},
-  {kind:"poster", sort:"2024-10", when:"2024", title:"Deciphering the neurogenic tumour microenvironment", where:"AACR Special Conference 2024, Boston", what:"Goli A, Dutta S. Cancer Research 84(22_Suppl), B024."},
+  {kind:"poster", sort:"2024-10", when:"2024", title:"Deciphering the neurogenic tumour microenvironment", where:"AACR Special Conference 2024, Boston", what:"Goli A, Dutta S. <i>Cancer Research</i> 84(22_Suppl), B024.", url:"https://doi.org/10.1158/1538-7445.TUMBODY-B024"},
   {kind:"poster", sort:"2023-05", when:"2023", title:"Telomeres & Telomerase", where:"Cold Spring Harbor Laboratory, New York"},
   {kind:"talk", sort:"2022-11", when:"2022", title:"49th Annual Conference of the Indian Immunology Society (Immunocon)", where:"India", tag:"Best oral presentation"}
 ];
