@@ -6,7 +6,7 @@
 window.SITE = window.SITE || {};
 window.SITE.journey = [
  {
-  "when": "2023 – present",
+  "when": "2023 – 2026",
   "title": "Researcher",
   "where": "Institute of Biochemistry and Molecular Cell Biology (IBMZ), University Medical Center Hamburg-Eppendorf (UKE), University of Hamburg",
   "what": "Research on cytoskeletal dynamics, organelle coordination and local translation in cancer cell migration. Teaching in UKE degree programmes (2026); supervised master's and PhD students in live-cell imaging, image analysis and cloning."
